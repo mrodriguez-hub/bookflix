@@ -1,0 +1,38 @@
+[
+  {
+    "id": "b1",
+    "title": "Cien años de soledad",
+    "author": "Gabriel García Márquez",
+    "year": 1967,
+    "cover": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cien%C3%A1osDeSoledad.jpg",
+    "tags": [
+      "realismo mágico",
+      "clásico"
+    ],
+    "description": "Una novela emblemática del realismo mágico que narra la historia de la familia Buendía."
+  },
+  {
+    "id": "b2",
+    "title": "El Principito",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943,
+    "cover": "https://upload.wikimedia.org/wikipedia/commons/6/6f/LePetitPrince.jpg",
+    "tags": [
+      "infantil",
+      "clásico"
+    ],
+    "description": "Un breve cuento poético con profundas enseñanzas sobre la vida y la amistad."
+  },
+  {
+    "id": "b3",
+    "title": "Sapiens: De animales a dioses",
+    "author": "Yuval Noah Harari",
+    "year": 2011,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/8/8d/Sapiens_A_Brief_History_of_Humankind.jpg",
+    "tags": [
+      "divulgación",
+      "historia"
+    ],
+    "description": "Un recorrido por la historia de la especie humana."
+  }
+]
